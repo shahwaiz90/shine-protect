@@ -1,0 +1,5 @@
+User-Agent: *
+Allow: /
+
+Host: https://www.shineandprotect.pk
+Sitemap: https://www.shineandprotect.pk/sitemap.xml
