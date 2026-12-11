@@ -11,13 +11,6 @@
 ## Prices (Launch price, PKR)
 - Pack of 3 (3 × 250 ml, 3 free foam applicator pads): Rs 1,200, free delivery
 
-## Bulk and wholesale (car washes, detailing studios, auto stores, showrooms)
-- 12+ bottles: Rs 380 a bottle
-- 24+ bottles: Rs 360 a bottle
-- 48+ bottles: Rs 340 a bottle
-- 100+ bottles: Rs 320 a bottle
-- Free delivery to businesses in Lahore and Faisalabad.
-
 ## How to use
 1. Spray. Lightly onto a clean microfiber cloth, or onto the surface from about 20 cm.
 2. Wipe. Spread it evenly over the dashboard, panels and trim, one small section at a time.
@@ -27,7 +20,7 @@ Safety: Don't use on the steering wheel, pedals, gear knob or windows, as it mak
 
 ## Questions
 ### Where do you deliver, and what does it cost?
-Anywhere in Lahore and Faisalabad, and delivery is free. Bulk orders also get free delivery. For other cities, message us on WhatsApp.
+Anywhere in Lahore and Faisalabad, and delivery is free. For other cities, message us on WhatsApp.
 
 ### What comes in the box?
 Three 250 ml Shine & Protect sprays and three free foam applicator pads, each sealed in its own pouch. The pack of 3 costs Rs 1,200 with free delivery.
@@ -39,7 +32,7 @@ Usually 1 to 2 working days. We confirm the time on WhatsApp after you order.
 Tap Order on any pack. WhatsApp opens with your order written. Send it with your name and address and we confirm the delivery day.
 
 ### How do I pay?
-Cash on delivery. You pay the rider when the bottles arrive. Bulk buyers can also pay by bank transfer.
+Cash on delivery. You pay the rider when the bottles arrive.
 
 ### Can I check the parcel before paying? (Parcel khol ke check kar sakte hain?)
 Yes. Open the parcel in front of the rider and check your bottles. Pay only when you're happy with what you got.
@@ -62,11 +55,7 @@ Yes, on vinyl and rexine (faux leather) seats and seat covers. For genuine leath
 ### Where is it made?
 In Pakistan.
 
-### What is the minimum for bulk prices?
-12 bottles. For 100 or more, message us for a special rate.
-
 ## Pages
-- [Home and order](https://shahwaiz90.github.io/shine-protect/): product, before and after photos, the pack of 3, how to use, bulk prices, FAQ
+- [Home and order](https://shahwaiz90.github.io/shine-protect/): product, before and after photos, the pack of 3, how to use, FAQ
 - [Pack of 3 and price](https://shahwaiz90.github.io/shine-protect/#shop)
 - [Before and after photos](https://shahwaiz90.github.io/shine-protect/#demo)
-- [Bulk prices](https://shahwaiz90.github.io/shine-protect/#bulk)
