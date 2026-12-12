@@ -18,4 +18,4 @@ User-Agent: meta-externalagent
 Allow: /
 Disallow: /style
 
-Sitemap: https://shine-protect.ahmadshahwaiz.workers.dev/sitemap.xml
+Sitemap: https://carshine.pk/sitemap.xml

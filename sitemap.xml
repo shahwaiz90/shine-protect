@@ -1,57 +1,25 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
-<url>
-<loc>https://shine-protect.ahmadshahwaiz.workers.dev/</loc>
-<image:image>
-<image:loc>https://shine-protect.ahmadshahwaiz.workers.dev/og.jpg</image:loc>
-</image:image>
-<image:image>
-<image:loc>https://shine-protect.ahmadshahwaiz.workers.dev/hero/dashboard.jpg</image:loc>
-</image:image>
-<image:image>
-<image:loc>https://shine-protect.ahmadshahwaiz.workers.dev/cars/suzuki.jpg</image:loc>
-</image:image>
-<image:image>
-<image:loc>https://shine-protect.ahmadshahwaiz.workers.dev/cars/corolla.jpg</image:loc>
-</image:image>
-<image:image>
-<image:loc>https://shine-protect.ahmadshahwaiz.workers.dev/cars/civic.jpg</image:loc>
-</image:image>
-<image:image>
-<image:loc>https://shine-protect.ahmadshahwaiz.workers.dev/cars/fortuner.jpg</image:loc>
-</image:image>
-<image:image>
-<image:loc>https://shine-protect.ahmadshahwaiz.workers.dev/gallery/door-before.jpg</image:loc>
-</image:image>
-<image:image>
-<image:loc>https://shine-protect.ahmadshahwaiz.workers.dev/gallery/door-after.jpg</image:loc>
-</image:image>
-<image:image>
-<image:loc>https://shine-protect.ahmadshahwaiz.workers.dev/gallery/headrest-before.jpg</image:loc>
-</image:image>
-<image:image>
-<image:loc>https://shine-protect.ahmadshahwaiz.workers.dev/gallery/headrest-after.jpg</image:loc>
-</image:image>
-<image:image>
-<image:loc>https://shine-protect.ahmadshahwaiz.workers.dev/gallery/wood-before.jpg</image:loc>
-</image:image>
-<image:image>
-<image:loc>https://shine-protect.ahmadshahwaiz.workers.dev/gallery/wood-after.jpg</image:loc>
-</image:image>
-<image:image>
-<image:loc>https://shine-protect.ahmadshahwaiz.workers.dev/gallery/bag-before.jpg</image:loc>
-</image:image>
-<image:image>
-<image:loc>https://shine-protect.ahmadshahwaiz.workers.dev/gallery/bag-after.jpg</image:loc>
-</image:image>
-<image:image>
-<image:loc>https://shine-protect.ahmadshahwaiz.workers.dev/gallery/laptop-before.jpg</image:loc>
-</image:image>
-<image:image>
-<image:loc>https://shine-protect.ahmadshahwaiz.workers.dev/gallery/laptop-after.jpg</image:loc>
-</image:image>
-<lastmod>2026-12-12T10:21:12.286Z</lastmod>
-<changefreq>weekly</changefreq>
-<priority>1</priority>
-</url>
+  <url>
+    <loc>https://carshine.pk/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <image:image><image:loc>https://carshine.pk/og.jpg</image:loc></image:image>
+    <image:image><image:loc>https://carshine.pk/hero/dashboard.jpg</image:loc></image:image>
+    <image:image><image:loc>https://carshine.pk/cars/suzuki.jpg</image:loc></image:image>
+    <image:image><image:loc>https://carshine.pk/cars/corolla.jpg</image:loc></image:image>
+    <image:image><image:loc>https://carshine.pk/cars/civic.jpg</image:loc></image:image>
+    <image:image><image:loc>https://carshine.pk/cars/fortuner.jpg</image:loc></image:image>
+    <image:image><image:loc>https://carshine.pk/gallery/door-before.jpg</image:loc></image:image>
+    <image:image><image:loc>https://carshine.pk/gallery/door-after.jpg</image:loc></image:image>
+    <image:image><image:loc>https://carshine.pk/gallery/headrest-before.jpg</image:loc></image:image>
+    <image:image><image:loc>https://carshine.pk/gallery/headrest-after.jpg</image:loc></image:image>
+    <image:image><image:loc>https://carshine.pk/gallery/wood-before.jpg</image:loc></image:image>
+    <image:image><image:loc>https://carshine.pk/gallery/wood-after.jpg</image:loc></image:image>
+    <image:image><image:loc>https://carshine.pk/gallery/bag-before.jpg</image:loc></image:image>
+    <image:image><image:loc>https://carshine.pk/gallery/bag-after.jpg</image:loc></image:image>
+    <image:image><image:loc>https://carshine.pk/gallery/laptop-before.jpg</image:loc></image:image>
+    <image:image><image:loc>https://carshine.pk/gallery/laptop-after.jpg</image:loc></image:image>
+  </url>
 </urlset>

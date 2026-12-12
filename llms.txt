@@ -3,7 +3,7 @@
 > CarShine.pk sells Shine & Protect, a 250 ml car interior care spray made in Pakistan. It restores the original look of dashboards, door panels, plastic, vinyl and rubber trim, leaves a protective silicone layer and a light, pleasant scent. It also refreshes old furniture, faded plastic and weathered metal at home. Sold online in Lahore and Faisalabad with cash on delivery; orders are placed on WhatsApp.
 
 ## Buy
-- Website: https://shine-protect.ahmadshahwaiz.workers.dev/
+- Website: https://carshine.pk/
 - Order on WhatsApp: https://wa.me/923126658132?text=Assalam%20o%20Alaikum!%20I%20want%20to%20order%20Shine%20%26%20Protect.
 - Payment: cash on delivery
 - Delivery: Lahore and Faisalabad, usually 1–2 working days. Free delivery.
@@ -26,6 +26,9 @@ Minimum 12 bottles. Suggested shelf price Rs 400 a bottle. Order on WhatsApp.
 Safety: Don't use on the steering wheel, pedals, gear knob or windows, as it makes surfaces slippery. Try a small hidden spot first. Keep away from children.
 
 ## Questions
+### What is Shine & Protect?
+Shine & Protect is a 250 ml silicone-based spray for car interiors, made in Pakistan by CarShine.pk. It restores the original deep look of faded dashboards, door panels, plastic, vinyl and rubber trim, and leaves a thin protective layer. It also refreshes old furniture, plastic and weathered metal at home.
+
 ### Where do you deliver, and what does it cost?
 Anywhere in Lahore and Faisalabad, and delivery is free. For other cities, message us on WhatsApp.
 
@@ -66,7 +69,7 @@ Yes, on vinyl and rexine (faux leather) seats and seat covers. For genuine leath
 In Pakistan.
 
 ## Pages
-- [Home and order](https://shine-protect.ahmadshahwaiz.workers.dev/): product, before and after photos, the pack of 3, how to use, bulk prices, FAQ
-- [Pack of 3 and price](https://shine-protect.ahmadshahwaiz.workers.dev/#shop)
-- [Bulk prices for businesses](https://shine-protect.ahmadshahwaiz.workers.dev/#bulk)
-- [Before and after photos](https://shine-protect.ahmadshahwaiz.workers.dev/#demo)
+- [Home and order](https://carshine.pk/): product, before and after photos, the pack of 3, how to use, bulk prices, FAQ
+- [Pack of 3 and price](https://carshine.pk/#shop)
+- [Bulk prices for businesses](https://carshine.pk/#bulk)
+- [Before and after photos](https://carshine.pk/#demo)
