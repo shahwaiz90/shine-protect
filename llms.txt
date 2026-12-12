@@ -11,6 +11,13 @@
 ## Prices (Launch price, PKR)
 - Pack of 3 (3 × 250 ml, 3 free foam applicator pads): Rs 1,200, free delivery
 
+## Bulk for businesses (PKR a bottle, free delivery)
+- 12–23 bottles: Rs 300
+- 24–47 bottles: Rs 280
+- 48–99 bottles: Rs 260
+- 100+ bottles: Rs 250
+Minimum 12 bottles. Suggested shelf price Rs 400 a bottle. Order on WhatsApp.
+
 ## How to use
 1. Spray. Lightly onto a clean microfiber cloth, or onto the surface from about 20 cm.
 2. Wipe. Spread it evenly over the dashboard, panels and trim, one small section at a time.
@@ -30,6 +37,9 @@ Usually 1 to 2 working days. We confirm the time on WhatsApp after you order.
 
 ### How do I order?
 Tap Order on any pack. WhatsApp opens with your order written. Send it with your name and address and we confirm the delivery day.
+
+### Do you sell in bulk to shops and car washes?
+Yes, from 12 bottles. Prices start at Rs 300 a bottle and drop to Rs 250 from 100 bottles, with free delivery to your business. Selling at Rs 400 a bottle leaves you a good margin.
 
 ### How do I pay?
 Cash on delivery. You pay the rider when the bottles arrive.
@@ -56,6 +66,7 @@ Yes, on vinyl and rexine (faux leather) seats and seat covers. For genuine leath
 In Pakistan.
 
 ## Pages
-- [Home and order](https://shahwaiz90.github.io/shine-protect/): product, before and after photos, the pack of 3, how to use, FAQ
+- [Home and order](https://shahwaiz90.github.io/shine-protect/): product, before and after photos, the pack of 3, how to use, bulk prices, FAQ
 - [Pack of 3 and price](https://shahwaiz90.github.io/shine-protect/#shop)
+- [Bulk prices for businesses](https://shahwaiz90.github.io/shine-protect/#bulk)
 - [Before and after photos](https://shahwaiz90.github.io/shine-protect/#demo)
