@@ -3,7 +3,7 @@
 > CarShine.pk sells Shine & Protect, a 250 ml car interior care spray made in Pakistan. It restores the original look of dashboards, door panels, plastic, vinyl and rubber trim, leaves a protective silicone layer and a light, pleasant scent. It also refreshes old furniture, faded plastic and weathered metal at home. Sold online in Lahore and Faisalabad with cash on delivery; orders are placed on WhatsApp.
 
 ## Buy
-- Website: https://shahwaiz90.github.io/shine-protect/
+- Website: https://shine-protect.ahmadshahwaiz.workers.dev/
 - Order on WhatsApp: https://wa.me/923126658132?text=Assalam%20o%20Alaikum!%20I%20want%20to%20order%20Shine%20%26%20Protect.
 - Payment: cash on delivery
 - Delivery: Lahore and Faisalabad, usually 1–2 working days. Free delivery.
@@ -66,7 +66,7 @@ Yes, on vinyl and rexine (faux leather) seats and seat covers. For genuine leath
 In Pakistan.
 
 ## Pages
-- [Home and order](https://shahwaiz90.github.io/shine-protect/): product, before and after photos, the pack of 3, how to use, bulk prices, FAQ
-- [Pack of 3 and price](https://shahwaiz90.github.io/shine-protect/#shop)
-- [Bulk prices for businesses](https://shahwaiz90.github.io/shine-protect/#bulk)
-- [Before and after photos](https://shahwaiz90.github.io/shine-protect/#demo)
+- [Home and order](https://shine-protect.ahmadshahwaiz.workers.dev/): product, before and after photos, the pack of 3, how to use, bulk prices, FAQ
+- [Pack of 3 and price](https://shine-protect.ahmadshahwaiz.workers.dev/#shop)
+- [Bulk prices for businesses](https://shine-protect.ahmadshahwaiz.workers.dev/#bulk)
+- [Before and after photos](https://shine-protect.ahmadshahwaiz.workers.dev/#demo)

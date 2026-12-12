@@ -18,4 +18,4 @@ User-Agent: meta-externalagent
 Allow: /
 Disallow: /style
 
-Sitemap: https://shahwaiz90.github.io/shine-protect/sitemap.xml
+Sitemap: https://shine-protect.ahmadshahwaiz.workers.dev/sitemap.xml
